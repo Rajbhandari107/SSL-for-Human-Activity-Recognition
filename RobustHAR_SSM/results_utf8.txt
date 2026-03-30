@@ -1,0 +1,20 @@
+﻿Loaded 7352 samples for train split.
+Loaded 2947 samples for test split.
+Loaded 13537 samples for WISDM train split.
+Loaded 3385 samples for WISDM test split.
+
+=== Cross-Dataset Diagnostics ===
+Train labels: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]
+Test labels: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]
+[UCI] sample 0 (first 5 timesteps, channel 0): [ 0.000449   -0.00066438 -0.00062765 -0.0002412   0.00061013]
+[WISDM] sample 0 (first 5 timesteps, channel 0): [-3.72 -3.68 -3.68 -3.72 -3.72]
+[WISDM] sample 0 AFTER scaling: [-19.085575 -18.88032  -18.88032  -19.085575 -19.085575]
+
+=== Cross-Dataset Results (UCI -> WISDM) ===
+Model loaded successfully: Supervised
+Supervised : Accuracy = 5.9%, F1 = 3.9%
+Model loaded successfully: Base Model
+Base Model : Accuracy = 4.8%, F1 = 1.7%
+Model loaded successfully: Proposed  
+[Proposed  ] Prediction distribution - Labels: [1 3 4 5], Counts: [  14  966  252 2153]
+Proposed   : Accuracy = 3.9%, F1 = 5.3%

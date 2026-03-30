@@ -1,0 +1,3 @@
+WISDM Zero-Shot Accuracy : 5.76%
+WISDM Zero-Shot Macro F1 : 4.57%
+Prediction Distribution  : {'Downstairs': np.int64(4), 'Sitting': np.int64(857), 'Standing': np.int64(2524)}

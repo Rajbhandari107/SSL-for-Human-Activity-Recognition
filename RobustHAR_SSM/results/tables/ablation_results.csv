@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,Macro F1
+Variant_D_Full,0.742,0.7598,0.7336,0.7219

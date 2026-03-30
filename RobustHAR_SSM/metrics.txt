@@ -1,0 +1,4 @@
+UCI labels: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]
+WISDM labels: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]
+UCI scale: [0.00109398 0.00376984 0.00465198 0.00225699 0.00092589]
+WISDM scale: [-3.72 -3.68 -3.68 -3.72 -3.72]

@@ -1,0 +1,4 @@
+Metric,Value
+Parameters,1112584
+MACs (FLOPs approx),Install 'thop' for exact FLOPs
+CPU Latency (ms/sample),9.07
